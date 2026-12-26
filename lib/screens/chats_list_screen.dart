@@ -20,8 +20,7 @@ class ChatsListScreen extends StatelessWidget {
           body: activeThreads.isEmpty
               ? const Center(
                   child: Text(
-                    'Henüz aktif bir sohbetin yok.
-Keşfet sekmesinden bir partnerle konuşmaya başla!',
+                    'Henüz aktif bir sohbetin yok.\nKeşfet sekmesinden bir partnerle konuşmaya başla!',
                     textAlign: TextAlign.center,
                     style: TextStyle(color: AppTheme.textSecondary),
                   ),
